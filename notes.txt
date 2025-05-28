@@ -1,0 +1,3 @@
+installed UUID package which helps by giving unique ids.
+
+installed a package named react icons by npm install react-icons --save
